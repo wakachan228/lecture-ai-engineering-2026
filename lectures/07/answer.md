@@ -131,4 +131,4 @@
 
 - 片付けの状況：済
 - `terraform destroy` の最後の行：Destroy complete! Resources: 36 destroyed.
-- state 用のバケットの削除：削除済み
+- state 用のバケットの削除（`delete-state-bucket.sh` の最後の行。バケット名に含まれるアカウント ID は伏せます）：バケット simplechat-tfstate-xxxxxxxxxxx-us-east-1 を削除しました。
